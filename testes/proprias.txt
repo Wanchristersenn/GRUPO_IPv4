@@ -1,0 +1,25 @@
+# palavra<TAB>esperado  (ε = palavra vazia)
+# aceitas
+1.2.3.4	aceita
+127.0.0.1	aceita
+249.250.251.252	aceita
+199.200.209.99	aceita
+100.10.1.0	aceita
+254.253.25.2	aceita
+26.29.30.99	aceita
+172.16.31.1	aceita
+9.99.199.249	aceita
+0.0.0.255	aceita
+# rejeitadas
+ε	rejeita
+1.2.3.4.	rejeita
+1.2.3.	rejeita
+.1.2.3.4	rejeita
+192.168.o.1	rejeita
+260.1.1.1	rejeita
+300.1.1.1	rejeita
+1.2.3.256	rejeita
+1.2.3.1000	rejeita
+00.1.1.1	rejeita
+1.2.3.04	rejeita
+1,2,3,4	rejeita

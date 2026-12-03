@@ -1,0 +1,10 @@
+# palavra<TAB>esperado
+192.168.0.1	aceita
+255.255.255.255	aceita
+10.0.0.255	aceita
+0.0.0.0	aceita
+256.1.1.1	rejeita
+01.2.3.4	rejeita
+1.2.3	rejeita
+1.2.3.4.5	rejeita
+1..2.3	rejeita
